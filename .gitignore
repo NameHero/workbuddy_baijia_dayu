@@ -1,0 +1,26 @@
+# 依赖（不提交到仓库）
+node_modules/
+__pycache__/
+*.pyc
+.env
+accounts/
+.DS_Store
+
+# 运行时缓存 / 状态
+data/
+*.log
+
+# 调试产物（截图 / 探针 / 备份）
+*.png
+*.jpg
+*.jpeg
+*.gif
+debug*
+probe_*
+set_schedule*.cjs
+check_*.cjs
+*_temp.*
+*.bak
+*.backup
+*.backup[0-9]
+*_old.js

@@ -1,0 +1,17 @@
+{
+  "name": "dayu-ops",
+  "version": "1.0.0",
+  "description": "大鱼号运营助手 - 文章自动发布/存草稿",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "marked": "^9.0.0",
+    "playwright": "^1.60.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

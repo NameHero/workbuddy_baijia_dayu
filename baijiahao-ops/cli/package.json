@@ -1,0 +1,33 @@
+{
+  "name": "baijiahao-ops",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "百家号创作者平台运营自动化 CLI — 支持多账号管理、文章发布、草稿保存",
+  "keywords": [
+    "baijiahao",
+    "百家号",
+    "自媒体",
+    "自动化",
+    "browser-automation",
+    "playwright"
+  ],
+  "license": "MIT",
+  "bin": {
+    "baijiahao-ops": "index.js"
+  },
+  "files": [
+    "index.js",
+    "src/"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "npx playwright install chromium || true"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "marked": "^17.0.5",
+    "playwright": "^1.50.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
